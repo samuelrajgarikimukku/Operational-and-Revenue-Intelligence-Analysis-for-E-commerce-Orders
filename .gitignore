@@ -10,7 +10,7 @@ env/
 
 #Documents 
 temp info.docx
-
+data
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
