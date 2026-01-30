@@ -1,0 +1,45 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+#Documents 
+temp info.docx
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE folders
+.vscode/
+.idea/
+
+# Log files
+*.log
+
+# Environment variables
+.env
+
+# Data files (keep raw data out of GitHub)
+data/raw_*.csv
+data/*.xlsx
+
+# Temporary files
+*.tmp
+*.bak
+
+# Power BI temporary files
+*.pbix.lock
+
+# Python build files
+build/
+dist/
+*.egg-info/
